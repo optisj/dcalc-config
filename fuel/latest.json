@@ -1,254 +1,254 @@
 {
   "_comment": "GitHub Actions가 자동 생성합니다. 직접 수정하지 마세요.",
   "_source": "한국석유공사 오피넷 (opinet.co.kr)",
-  "_fetchedAt": "2026-11-28T10:58:04+00:00",
-  "tradeDate": "20261128",
+  "_fetchedAt": "2026-11-28T18:38:14+00:00",
+  "tradeDate": "20261129",
   "national": {
     "premium": {
       "name": "고급휘발유",
-      "price": 2332.93,
-      "diff": -3.78
+      "price": 2332.51,
+      "diff": -0.76
     },
     "gasoline": {
       "name": "휘발유",
-      "price": 1853.6,
-      "diff": -0.03
+      "price": 1853.52,
+      "diff": -0.02
     },
     "diesel": {
       "name": "경유",
-      "price": 1840.64,
-      "diff": -0.19
+      "price": 1840.48,
+      "diff": -0.27
     },
     "kerosene": {
       "name": "실내등유",
-      "price": 1567.77,
-      "diff": 0.17
+      "price": 1567.76,
+      "diff": 0.02
     },
     "lpg": {
       "name": "자동차용 LPG",
-      "price": 1178.15,
-      "diff": 0.16
+      "price": 1178.14,
+      "diff": -0.02
     }
   },
   "regions": {
     "01": {
       "name": "서울",
       "prices": {
-        "gasoline": 1898.41,
-        "premium": 2391.28,
+        "gasoline": 1898.22,
+        "premium": 2390.01,
         "kerosene": 1709.49,
-        "diesel": 1880.94,
+        "diesel": 1880.46,
         "lpg": 1238.14
       },
       "diffs": {
-        "gasoline": -0.1,
-        "premium": -2.61,
+        "gasoline": -0.23,
+        "premium": -1.67,
         "kerosene": 0.0,
-        "diesel": 0.07,
+        "diesel": -0.46,
         "lpg": 0.0
       }
     },
     "02": {
       "name": "경기",
       "prices": {
-        "gasoline": 1849.65,
-        "premium": 2331.33,
-        "kerosene": 1585.95,
-        "diesel": 1834.93,
-        "lpg": 1180.82
+        "gasoline": 1849.77,
+        "premium": 2330.83,
+        "kerosene": 1585.94,
+        "diesel": 1834.92,
+        "lpg": 1180.92
       },
       "diffs": {
-        "gasoline": -0.03,
-        "premium": -4.89,
-        "kerosene": 0.34,
-        "diesel": -0.07,
-        "lpg": 0.36
+        "gasoline": 0.13,
+        "premium": -0.74,
+        "kerosene": -0.04,
+        "diesel": -0.04,
+        "lpg": 0.1
       }
     },
     "03": {
       "name": "강원",
       "prices": {
-        "gasoline": 1866.17,
-        "premium": 2359.99,
+        "gasoline": 1866.09,
+        "premium": 2359.38,
         "kerosene": 1544.27,
-        "diesel": 1856.84,
-        "lpg": 1208.69
+        "diesel": 1856.6,
+        "lpg": 1208.44
       },
       "diffs": {
-        "gasoline": -0.07,
-        "premium": -4.05,
-        "kerosene": -0.02,
-        "diesel": -0.01,
-        "lpg": 0.25
+        "gasoline": -0.13,
+        "premium": -1.0,
+        "kerosene": -0.15,
+        "diesel": -0.37,
+        "lpg": -0.25
       }
     },
     "04": {
       "name": "충북",
       "prices": {
-        "gasoline": 1860.88,
+        "gasoline": 1860.84,
         "premium": 2352.55,
-        "kerosene": 1555.96,
-        "diesel": 1847.72,
+        "kerosene": 1556.08,
+        "diesel": 1847.81,
         "lpg": 1168.04
       },
       "diffs": {
-        "gasoline": -0.18,
-        "premium": -3.51,
-        "kerosene": 0.19,
-        "diesel": -0.17,
+        "gasoline": -0.15,
+        "premium": -1.02,
+        "kerosene": -0.18,
+        "diesel": -0.31,
         "lpg": 0.0
       }
     },
     "05": {
       "name": "충남",
       "prices": {
-        "gasoline": 1860.64,
-        "premium": 2333.82,
-        "kerosene": 1549.0,
-        "diesel": 1847.53,
-        "lpg": 1183.31
+        "gasoline": 1860.55,
+        "premium": 2333.35,
+        "kerosene": 1548.94,
+        "diesel": 1847.36,
+        "lpg": 1183.08
       },
       "diffs": {
-        "gasoline": -0.07,
-        "premium": -4.65,
-        "kerosene": -0.06,
-        "diesel": -0.28,
-        "lpg": 0.0
+        "gasoline": -0.04,
+        "premium": -0.47,
+        "kerosene": 0.0,
+        "diesel": -0.32,
+        "lpg": -0.23
       }
     },
     "06": {
       "name": "전북",
       "prices": {
-        "gasoline": 1854.96,
-        "premium": 2339.89,
-        "kerosene": 1548.34,
-        "diesel": 1843.46,
+        "gasoline": 1854.63,
+        "premium": 2341.7,
+        "kerosene": 1548.4,
+        "diesel": 1843.21,
         "lpg": 1142.07
       },
       "diffs": {
-        "gasoline": 0.32,
-        "premium": -4.7,
-        "kerosene": -0.06,
-        "diesel": -0.1,
-        "lpg": -0.05
+        "gasoline": 0.74,
+        "premium": 0.0,
+        "kerosene": 0.26,
+        "diesel": 0.53,
+        "lpg": 0.0
       }
     },
     "08": {
       "name": "경북",
       "prices": {
-        "gasoline": 1847.75,
+        "gasoline": 1847.65,
         "premium": 2329.55,
-        "kerosene": 1558.13,
-        "diesel": 1834.59,
-        "lpg": 1163.5
+        "kerosene": 1558.27,
+        "diesel": 1834.15,
+        "lpg": 1163.55
       },
       "diffs": {
-        "gasoline": 0.01,
-        "premium": -4.79,
-        "kerosene": 0.5,
-        "diesel": -0.06,
-        "lpg": 0.45
+        "gasoline": -0.1,
+        "premium": -0.48,
+        "kerosene": 0.69,
+        "diesel": -0.76,
+        "lpg": 0.0
       }
     },
     "09": {
       "name": "경남",
       "prices": {
-        "gasoline": 1847.1,
-        "premium": 2318.72,
-        "kerosene": 1578.24,
-        "diesel": 1834.36,
+        "gasoline": 1847.11,
+        "premium": 2318.61,
+        "kerosene": 1578.08,
+        "diesel": 1834.14,
         "lpg": 1158.95
       },
       "diffs": {
-        "gasoline": 0.2,
-        "premium": -3.11,
-        "kerosene": -0.16,
-        "diesel": -0.12,
-        "lpg": 0.29
+        "gasoline": 0.04,
+        "premium": -0.5,
+        "kerosene": -0.34,
+        "diesel": -0.31,
+        "lpg": 0.0
       }
     },
     "10": {
       "name": "부산",
       "prices": {
-        "gasoline": 1835.98,
+        "gasoline": 1835.92,
         "premium": 2288.93,
-        "kerosene": 1620.72,
-        "diesel": 1821.65,
+        "kerosene": 1620.26,
+        "diesel": 1821.71,
         "lpg": 1167.45
       },
       "diffs": {
-        "gasoline": -0.11,
-        "premium": -0.74,
-        "kerosene": 1.38,
-        "diesel": -0.36,
+        "gasoline": -0.03,
+        "premium": 0.0,
+        "kerosene": -0.55,
+        "diesel": -0.14,
         "lpg": 0.0
       }
     },
     "11": {
       "name": "제주",
       "prices": {
-        "gasoline": 1884.85,
+        "gasoline": 1884.78,
         "premium": 2447.78,
         "kerosene": 1549.55,
-        "diesel": 1869.92,
+        "diesel": 1869.95,
         "lpg": 1216.34
       },
       "diffs": {
-        "gasoline": 0.04,
+        "gasoline": -0.06,
         "premium": 0.0,
-        "kerosene": 0.12,
-        "diesel": -0.05,
+        "kerosene": 0.0,
+        "diesel": -0.1,
         "lpg": 0.0
       }
     },
     "14": {
       "name": "대구",
       "prices": {
-        "gasoline": 1826.53,
+        "gasoline": 1826.63,
         "premium": 2330.59,
-        "kerosene": 1588.36,
-        "diesel": 1812.75,
+        "kerosene": 1588.01,
+        "diesel": 1812.79,
         "lpg": 1198.62
       },
       "diffs": {
-        "gasoline": 0.03,
-        "premium": -2.2,
-        "kerosene": 3.66,
-        "diesel": -0.49,
+        "gasoline": 0.1,
+        "premium": -0.66,
+        "kerosene": 0.0,
+        "diesel": -0.04,
         "lpg": 0.0
       }
     },
     "15": {
       "name": "인천",
       "prices": {
-        "gasoline": 1843.45,
-        "premium": 2309.93,
+        "gasoline": 1843.96,
+        "premium": 2309.62,
         "kerosene": 1587.7,
-        "diesel": 1828.97,
+        "diesel": 1829.45,
         "lpg": 1174.81
       },
       "diffs": {
-        "gasoline": -0.26,
-        "premium": -2.58,
-        "kerosene": -0.96,
-        "diesel": -0.71,
+        "gasoline": 0.51,
+        "premium": -1.09,
+        "kerosene": 0.0,
+        "diesel": -0.4,
         "lpg": 0.0
       }
     },
     "17": {
       "name": "대전",
       "prices": {
-        "gasoline": 1834.99,
+        "gasoline": 1833.02,
         "premium": 2310.45,
         "kerosene": 1584.51,
-        "diesel": 1824.13,
+        "diesel": 1822.18,
         "lpg": 1150.65
       },
       "diffs": {
-        "gasoline": -0.77,
-        "premium": -2.58,
+        "gasoline": -2.13,
+        "premium": -0.65,
         "kerosene": 0.0,
-        "diesel": -1.63,
+        "diesel": -2.38,
         "lpg": 0.0
       }
     },
@@ -257,15 +257,15 @@
       "prices": {
         "gasoline": 1831.76,
         "premium": 2295.04,
-        "kerosene": 1600.88,
-        "diesel": 1823.15,
+        "kerosene": 1601.43,
+        "diesel": 1822.97,
         "lpg": 1184.52
       },
       "diffs": {
-        "gasoline": -0.05,
+        "gasoline": 0.0,
         "premium": 0.0,
-        "kerosene": -0.55,
-        "diesel": 0.01,
+        "kerosene": 0.55,
+        "diesel": -0.32,
         "lpg": 0.0
       }
     },
@@ -279,10 +279,10 @@
         "lpg": 1182.71
       },
       "diffs": {
-        "gasoline": -0.2,
-        "premium": -0.62,
-        "kerosene": 0.0,
-        "diesel": -0.21,
+        "gasoline": 0.0,
+        "premium": 0.0,
+        "kerosene": -3.13,
+        "diesel": -0.79,
         "lpg": 0.0
       }
     }
