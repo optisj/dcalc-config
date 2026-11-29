@@ -1,7 +1,7 @@
 {
   "_comment": "GitHub Actions가 자동 생성합니다. 직접 수정하지 마세요.",
   "_source": "한국석유공사 오피넷 (opinet.co.kr)",
-  "_fetchedAt": "2026-11-29T17:13:53+00:00",
+  "_fetchedAt": "2026-11-29T23:23:19+00:00",
   "tradeDate": "20261130",
   "national": {
     "premium": {
@@ -18,6 +18,11 @@
       "name": "경유",
       "price": 1840.49,
       "diff": -0.05
+    },
+    "kerosene": {
+      "name": "실내등유",
+      "price": 1567.79,
+      "diff": -0.03
     },
     "lpg": {
       "name": "자동차용 LPG",
